@@ -52,18 +52,9 @@ You can check the SHA-256 of the file you downloaded against the value above to 
 
 ## All releases
 
-| Version | Released | APK |
-| --- | --- | --- |
-| v1.2.7 | 19 Dec 2026 | [SkillSum-Attendance-v1.2.7-464de4ed-35af8146.apk](https://github.com/Alex0775edu/SkillSum-Attendance-Releases/releases/download/v1.2.7/SkillSum-Attendance-v1.2.7-464de4ed-35af8146.apk) |
-| v1.2.5 | 19 Dec 2026 | [SkillSum-Attendance-v1.2.5.apk](https://github.com/Alex0775edu/SkillSum-Attendance-Releases/releases/download/v1.2.5/SkillSum-Attendance-v1.2.5.apk) |
-| v1.2.4 | 19 Dec 2026 | [SkillSum-Attendance-v1.2.4.apk](https://github.com/Alex0775edu/SkillSum-Attendance-Releases/releases/download/v1.2.4/SkillSum-Attendance-v1.2.4.apk) |
-| v1.2.3 | 19 Dec 2026 | [SkillSum-Attendance-v1.2.3.apk](https://github.com/Alex0775edu/SkillSum-Attendance-Releases/releases/download/v1.2.3/SkillSum-Attendance-v1.2.3.apk) |
-| v1.2.2 | 9 Nov 2026 | [SkillSum-Attendance-v1.2.2.apk](https://github.com/Alex0775edu/SkillSum-Attendance-Releases/releases/download/v1.2.2/SkillSum-Attendance-v1.2.2.apk) |
-| v1.2.1 | 9 Nov 2026 | [SkillSum-Attendance-v1.2.1.apk](https://github.com/Alex0775edu/SkillSum-Attendance-Releases/releases/download/v1.2.1/SkillSum-Attendance-v1.2.1.apk) |
-| v1.2.0 | 9 Nov 2026 | [SkillSum-Attendance-v1.2.0.apk](https://github.com/Alex0775edu/SkillSum-Attendance-Releases/releases/download/v1.2.0/SkillSum-Attendance-v1.2.0.apk) |
-| v1.1.0 | 7 Nov 2026 | [SkillSum-Attendance-v1.1.0.apk](https://github.com/Alex0775edu/SkillSum-Attendance-Releases/releases/download/v1.1.0/SkillSum-Attendance-v1.1.0.apk) |
+Every version, with its date and APK, is listed on the [Releases page](https://github.com/Alex0775edu/SkillSum-Attendance-Releases/releases). GitHub keeps that list up to date, so it is always the current one. The newest build is always at [releases/latest](https://github.com/Alex0775edu/SkillSum-Attendance-Releases/releases/latest).
 
-Only install the latest version unless you have a reason to go back. Older builds stay online so existing users can reinstall a specific version.
+Older builds stay online so an existing user can reinstall a specific version. Only install the latest one unless you have a reason to go back.
 
 ## Web version
 
